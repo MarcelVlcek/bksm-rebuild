@@ -1,0 +1,39 @@
+.hero-card{
+    display: flex;
+    margin:100px 250px 0 0;
+    
+   
+}
+
+.one-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 135px;
+    width: 150px;
+    margin: 0 25px;
+    border-radius: 5px;
+    background-color: #CFDCF3;
+    transform: skewX(-5deg);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+    
+}
+
+.one-card:hover {
+  transform: translateY(-10px) rotate(-3deg);
+}
+
+.savage-icon{
+    font-size: 40px;
+    color: #0f2f5c;
+}
+
+.one-card:nth-of-type(3) .savage-icon {
+  color: rgb(239,172,2);
+}
+
+.one-card h4{
+    color:rgb(28,50,90);
+}

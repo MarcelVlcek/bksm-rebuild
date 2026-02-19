@@ -1,0 +1,12 @@
+.main-nav ul{
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+}
+
+.main-nav a{
+  font-weight: 600;
+  text-decoration: none;
+  padding: 5px 10px;
+  color: rgb(49, 47, 47);
+}
